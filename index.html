@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en" class="is-loading">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed Risal p — Graphic Designer, Video Editor &amp; Visual Storyteller</title>
+  <meta
+    name="description"
+    content="Portfolio of Mohammed Risal p — Creative Designer, Video Editor, and Visual Storyteller from Kumbidi, Kerala, India. Turning Ideas Into Visual Experiences."
+  />
+  <meta name="theme-color" content="#070708" />
+
+  <!-- Preconnect & Google Fonts: Swiss Grotesque + Editorial Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       MINIMAL ARCHITECTURAL PRELOADER
+       ========================================================= -->
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader__frame">
+      <div class="preloader__top">
+        <span class="mono-label">MRP / PORTFOLIO</span>
+        <span class="mono-label">KUMBIDI • KERALA</span>
+      </div>
+      <div class="preloader__center">
+        <span class="preloader__monogram">MRP</span>
+        <span class="preloader__counter" id="preloader-counter">00</span>
+      </div>
+      <div class="preloader__bar-wrap">
+        <div class="preloader__bar" id="preloader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Grain & Ambient Grid Overlay -->
+  <div class="ambient-grain" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       PERSISTENT TOP NAVIGATION
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <nav class="nav-group nav-group--left" aria-label="Primary Left">
+        <a href="#home" class="nav-link" data-nav="home">Home</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+      </nav>
+
+      <a href="#home" class="brand-monogram" data-nav="home" aria-label="Mohammed Risal p Home">
+        <span>MRP</span>
+      </a>
+
+      <nav class="nav-group nav-group--right" aria-label="Primary Right">
+        <a href="#graphic-design" class="nav-link" data-nav="graphic-design">Graphics</a>
+        <a href="#video-editing" class="nav-link" data-nav="video-editing">Videos</a>
+        <a href="#education" class="nav-link" data-nav="education">Education</a>
+        <a href="#contact" class="nav-link nav-link--cta" data-nav="contact">( Contact )</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+        aria-label="Toggle Navigation Menu"
+      >
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__bars"><i></i><i></i></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__inner">
+      <div class="mobile-drawer__meta mono-label">NAVIGATION / INDEX</div>
+      <nav class="mobile-drawer__links" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-link" data-nav="home"><span>01</span> Home</a>
+        <a href="#about" class="mobile-link" data-nav="about"><span>02</span> About Me</a>
+        <a href="#skills" class="mobile-link" data-nav="skills"><span>03</span> Skills &amp; Tools</a>
+        <a href="#projects" class="mobile-link" data-nav="projects"><span>04</span> Featured Projects</a>
+        <a href="#graphic-design" class="mobile-link" data-nav="graphic-design"><span>05</span> Graphic Design</a>
+        <a href="#video-editing" class="mobile-link" data-nav="video-editing"><span>06</span> Video Editing</a>
+        <a href="#experience" class="mobile-link" data-nav="experience"><span>07</span> Experience</a>
+        <a href="#education" class="mobile-link" data-nav="education"><span>08</span> Education</a>
+        <a href="#contact" class="mobile-link" data-nav="contact"><span>09</span> Contact</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <span class="mono-label">Mohammed Risal p</span>
+        <span class="mono-label">Kumbidi, Kerala, India</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN PORTFOLIO VIEW
+       ========================================================= -->
+  <main id="portfolio-main" class="swiss-shell">
+    <!-- Persistent Vertical Grid Guides -->
+    <div class="grid-rails" aria-hidden="true">
+      <span class="grid-rail"></span>
+      <span class="grid-rail"></span>
+      <span class="grid-rail"></span>
+      <span class="grid-rail"></span>
+    </div>
+
+    <!-- 1. HERO SECTION -->
+    <section id="home" class="hero-section grid-band">
+      <span class="crosshair crosshair--tl" aria-hidden="true">+</span>
+      <span class="crosshair crosshair--tr" aria-hidden="true">+</span>
+
+      <div class="hero-top-meta">
+        <div class="meta-cell" data-reveal>
+          <span class="mono-label">CREATIVE DESIGNER &amp; EDITOR</span>
+          <p class="micro-copy">Mohammed Risal p — Based in Kumbidi, Kerala, India. Transforming ideas into visual systems &amp; film.</p>
+        </div>
+        <div class="meta-cell meta-cell--right" data-reveal>
+          <span class="mono-label">DISCIPLINES</span>
+          <p class="micro-copy">Graphic Design / Video Editing / Brand Identity / Motion Graphics</p>
+        </div>
+      </div>
+
+      <!-- Swiss Editorial Split Typography + Monochrome Portrait -->
+      <div class="hero-stage">
+        <div class="hero-portrait-wrap" id="hero-portrait-wrap">
+          <div class="hero-aura" aria-hidden="true"></div>
+          <img
+            src="assets/images/hero-portrait.jpg"
+            alt="Mohammed Risal p — Creative Designer and Video Editor Portrait Placeholder"
+            class="hero-portrait"
+            fetchpriority="high"
+            decoding="async"
+          />
+          <span class="hero-portrait__tag mono-label">PROFILE PLACEHOLDER • MOHAMMED RISAL P</span>
+        </div>
+
+        <h1 class="hero-headline" aria-label="Turning Ideas Into Visual Experiences.">
+          <span class="hero-line hero-line--split" data-reveal>
+            <span class="word-left">Turning</span>
+            <span class="word-right">Ideas Into</span>
+          </span>
+          <span class="hero-line hero-line--split hero-line--mid" data-reveal>
+            <span class="word-left">Visual</span>
+            <span class="word-right accent-gold">Experiences.</span>
+          </span>
+        </h1>
+      </div>
+
+      <div class="hero-bottom-grid">
+        <div class="hero-bottom-cell" data-reveal>
+          <span class="mono-label gold-text">ROLE &amp; FOCUS</span>
+          <p class="hero-subheading">Graphic Designer | Video Editor | Creative Thinker</p>
+        </div>
+        <div class="hero-bottom-cell hero-bottom-cell--intro" data-reveal>
+          <p class="micro-copy">
+            Crafting high-impact brand identities, social campaigns, wedding &amp; event visuals, and cinematic video edits that leave a lasting impression.
+          </p>
+        </div>
+        <div class="hero-bottom-cell hero-bottom-cell--actions" data-reveal>
+          <a href="#projects" class="btn btn--gold">
+            <span>Explore My Work</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a href="#contact" class="btn btn--bracket">
+            <span>( Contact Me )</span>
+          </a>
+        </div>
+      </div>
+
+      <span class="crosshair crosshair--bl" aria-hidden="true">+</span>
+      <span class="crosshair crosshair--br" aria-hidden="true">+</span>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">01 / ABOUT ME</span>
+        </div>
+        <div class="section-title-cell" data-reveal>
+          <h2 class="section-heading">
+            Creative Direction at the Intersection of <span class="muted-inline">Design</span> &amp; <span class="accent-gold">Storytelling</span>
+          </h2>
+        </div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-cell about-cell--facts" data-reveal>
+          <div class="fact-item">
+            <span class="mono-label">NAME</span>
+            <p>Mohammed Risal p</p>
+          </div>
+          <div class="fact-item">
+            <span class="mono-label">LOCATION</span>
+            <p>Kumbidi, Kerala, India</p>
+          </div>
+          <div class="fact-item">
+            <span class="mono-label">EDUCATION</span>
+            <p>B.Com Computer Application (Passout)</p>
+          </div>
+          <div class="fact-item">
+            <span class="mono-label">INSTITUTION</span>
+            <p>Assabah Arts &amp; Science College Valayamkulam</p>
+          </div>
+        </div>
+
+        <div class="about-cell about-cell--bio" data-reveal>
+          <p class="lead-statement" id="about-intro-text"></p>
+          <p class="body-copy" id="about-extended-text"></p>
+          <div class="about-pill-row">
+            <span class="editorial-tag">Continuous Creative Learning</span>
+            <span class="editorial-tag">Trend-Driven Visual Craft</span>
+            <span class="editorial-tag">Brand &amp; Digital Storytelling</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS & SOFTWARE SECTION -->
+    <section id="skills" class="skills-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">02 / CAPABILITIES</span>
+        </div>
+        <div class="section-title-cell" data-reveal>
+          <h2 class="section-heading">Creative Skills &amp; <span class="muted-inline">Software Mastery</span></h2>
+        </div>
+      </div>
+
+      <!-- 01–10 Numbered Swiss Skills Matrix -->
+      <div class="skills-matrix" id="skills-matrix"></div>
+
+      <!-- Software & Tools Row -->
+      <div class="software-band">
+        <div class="software-band__header" data-reveal>
+          <span class="mono-label">PRIMARY PRODUCTION SUITE</span>
+          <span class="mono-label muted-inline">ADOBE CREATIVE CLOUD</span>
+        </div>
+        <div class="software-grid" id="software-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS SECTION -->
+    <section id="projects" class="projects-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">03 / FEATURED WORK</span>
+        </div>
+        <div class="section-title-cell section-title-cell--split" data-reveal>
+          <h2 class="section-heading">Crafting Designs <span class="muted-inline">That Speak</span></h2>
+          <p class="micro-copy section-intro-note">
+            Selected branding, event campaign, luxury packaging, and film editing case studies. Click any project to inspect its full concept, process, results, and gallery.
+          </p>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid"></div>
+
+      <!-- Signature Luxury Showcase Spread (Inspired by Reference Book Spread) -->
+      <article class="signature-spread" data-reveal>
+        <div class="signature-spread__text">
+          <span class="mono-label gold-text">SIGNATURE BRAND WORLD • EST. 2026</span>
+          <h3 class="signature-spread__title">KHUDHA HAWA<br />Eau de Parfum</h3>
+          <p class="body-copy">
+            An atmospheric study in elegance, individuality, and modern luxury—combining Arabic-inspired calligraphy concepts, matte-black bottle typography, rigid packaging, apparel mockups, and billboard direction.
+          </p>
+        </div>
+        <div class="signature-spread__media">
+          <img
+            src="assets/images/khudha-hawa-showcase.jpg"
+            alt="KHUDHA HAWA Eau de Parfum luxury packaging and brand identity suite"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="signature-spread__cta">
+          <p class="micro-copy">
+            Explore the complete visual identity, calligraphy architecture, packaging mockups, and advertising visuals inside the full case study.
+          </p>
+          <button type="button" class="btn btn--bracket open-project-btn" data-project-id="khudha-hawa">
+            <span>( Explore Khudha Hawa )</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. GRAPHIC DESIGN PORTFOLIO GALLERY -->
+    <section id="graphic-design" class="gallery-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">04 / GRAPHIC DESIGN</span>
+        </div>
+        <div class="section-title-cell section-title-cell--split" data-reveal>
+          <h2 class="section-heading">Visual Identity &amp; <span class="muted-inline">Print Archive</span></h2>
+          <div class="filter-bar" id="graphic-filter-bar" role="tablist" aria-label="Filter Graphic Design Works"></div>
+        </div>
+      </div>
+
+      <div class="graphic-gallery-grid" id="graphic-gallery-grid"></div>
+    </section>
+
+    <!-- 6. VIDEO EDITING SHOWCASE -->
+    <section id="video-editing" class="video-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">05 / VIDEO EDITING</span>
+        </div>
+        <div class="section-title-cell section-title-cell--split" data-reveal>
+          <h2 class="section-heading">Motion, Reels &amp; <span class="muted-inline">Cinematic Cuts</span></h2>
+          <div class="filter-bar" id="video-filter-bar" role="tablist" aria-label="Filter Video Works"></div>
+        </div>
+      </div>
+
+      <div class="video-showcase-grid" id="video-showcase-grid"></div>
+    </section>
+
+    <!-- 7. EXPERIENCE SECTION (Reference Track Record Matrix) -->
+    <section id="experience" class="experience-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">06 / EXPERIENCE</span>
+        </div>
+        <div class="section-title-cell" data-reveal>
+          <h2 class="section-heading">A Track Record of <span class="muted-inline">Creative Involvement</span></h2>
+        </div>
+      </div>
+
+      <div class="experience-table-wrap">
+        <div class="experience-head mono-label">
+          <span>BRAND / PROJECT</span>
+          <span>SCOPE</span>
+          <span>ROLE</span>
+          <span>CONTRIBUTION</span>
+          <span>DISCIPLINE</span>
+        </div>
+        <div class="experience-rows" id="experience-rows"></div>
+        <!-- Floating preview card on desktop row hover -->
+        <div class="hover-preview" id="hover-preview" aria-hidden="true">
+          <img src="" alt="" id="hover-preview-img" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. EDUCATION TIMELINE SECTION -->
+    <section id="education" class="education-section grid-band">
+      <div class="section-header-grid">
+        <div class="section-label-cell" data-reveal>
+          <span class="mono-label gold-text">07 / EDUCATION</span>
+        </div>
+        <div class="section-title-cell" data-reveal>
+          <h2 class="section-heading">Academic <span class="muted-inline">Foundation</span></h2>
+        </div>
+      </div>
+
+      <div class="timeline-list" id="education-timeline"></div>
+    </section>
+
+    <!-- 9. CONTACT & FOOTER WORDMARK SECTION -->
+    <section id="contact" class="contact-section grid-band">
+      <div class="contact-top-grid">
+        <div class="contact-headline-cell" data-reveal>
+          <span class="mono-label gold-text">08 / GET IN TOUCH</span>
+          <h2 class="contact-headline">
+            Ready to<br />
+            Create<br />
+            Something<br />
+            <span class="accent-gold">Memorable</span>?
+          </h2>
+        </div>
+
+        <div class="contact-action-cell" data-reveal>
+          <p class="body-copy">
+            Available for brand identity design, promotional campaigns, event branding, and creative video editing collaborations.
+          </p>
+          <button type="button" class="btn btn--gold btn--large" id="open-inquiry-btn">
+            <span>( Let's Talk )</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </button>
+
+          <div class="contact-cards" id="contact-cards"></div>
+          <p class="mono-label placeholder-note" id="contact-placeholder-note"></p>
+        </div>
+
+        <div class="contact-links-cell" data-reveal>
+          <div class="link-column">
+            <span class="mono-label">SECTIONS</span>
+            <a href="#home">( Home )</a>
+            <a href="#about">( About Me )</a>
+            <a href="#skills">( Skills )</a>
+            <a href="#projects">( Projects )</a>
+            <a href="#graphic-design">( Graphic Design )</a>
+            <a href="#video-editing">( Video Editing )</a>
+            <a href="#education">( Education )</a>
+          </div>
+          <div class="link-column" id="social-link-column">
+            <span class="mono-label">SOCIAL &amp; DIRECT</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="wordmark-band" data-reveal>
+        <div class="giant-wordmark">Mohammed Risal p</div>
+      </div>
+
+      <footer class="site-footer">
+        <span class="mono-label">KUMBIDI, KERALA, INDIA</span>
+        <span class="mono-label">GRAPHIC DESIGNER • VIDEO EDITOR • VISUAL STORYTELLER</span>
+        <span class="mono-label">&copy; <span id="current-year"></span> MOHAMMED RISAL P</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       DETAILED PROJECT PAGE VIEW (#/project/<id>)
+       ========================================================= -->
+  <section id="project-detail-view" class="project-detail-view" aria-hidden="true" hidden>
+    <div class="swiss-shell">
+      <div class="detail-topbar">
+        <button type="button" class="btn btn--bracket" id="back-to-portfolio-btn">
+          <span>← Back to Portfolio</span>
+        </button>
+        <span class="mono-label gold-text" id="detail-breadcrumb">PROJECT 01</span>
+      </div>
+
+      <div id="project-detail-content"></div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL (Gallery Image Zoom)
+       ========================================================= -->
+  <div class="modal-backdrop" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <span class="mono-label gold-text" id="lightbox-category">GALLERY</span>
+          <h3 id="lightbox-title">Artwork Title</h3>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="icon-btn" id="lightbox-prev" aria-label="Previous Image">←</button>
+          <button type="button" class="icon-btn" id="lightbox-next" aria-label="Next Image">→</button>
+          <button type="button" class="icon-btn icon-btn--close" id="lightbox-close" aria-label="Close Preview">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-stage">
+        <img src="" alt="" id="lightbox-img" />
+      </div>
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       VIDEO / REEL PREVIEW MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Video Showcase Preview">
+    <div class="video-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <span class="mono-label gold-text" id="video-modal-meta">REEL PREVIEW</span>
+          <h3 id="video-modal-title">Video Title</h3>
+        </div>
+        <button type="button" class="icon-btn icon-btn--close" id="video-modal-close" aria-label="Close Video Preview">✕</button>
+      </div>
+      <div class="video-stage" id="video-stage"></div>
+      <p class="lightbox-caption" id="video-modal-summary"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       INQUIRY COMPOSER MODAL (Client-Side Brief Generator)
+       ========================================================= -->
+  <div class="modal-backdrop" id="inquiry-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Start a Project Inquiry">
+    <div class="inquiry-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-meta">
+          <span class="mono-label gold-text">PROJECT INQUIRY</span>
+          <h3>Start a Creative Collaboration</h3>
+        </div>
+        <button type="button" class="icon-btn icon-btn--close" id="inquiry-close" aria-label="Close Inquiry Modal">✕</button>
+      </div>
+      <form id="inquiry-form" class="inquiry-form">
+        <div class="form-row">
+          <label for="inq-name" class="mono-label">YOUR NAME</label>
+          <input id="inq-name" type="text" required placeholder="e.g. Sarah / Brand Name" />
+        </div>
+        <div class="form-row">
+          <label for="inq-service" class="mono-label">SERVICE NEEDED</label>
+          <select id="inq-service">
+            <option value="Brand Identity & Graphic Design">Brand Identity &amp; Graphic Design</option>
+            <option value="Video Editing & Instagram Reels">Video Editing &amp; Instagram Reels</option>
+            <option value="Event Branding (Weddings / Catering)">Event Branding (Weddings / Catering)</option>
+            <option value="Motion Graphics & Promotional Ads">Motion Graphics &amp; Promotional Ads</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="inq-message" class="mono-label">PROJECT BRIEF</label>
+          <textarea id="inq-message" rows="4" required placeholder="Tell me about your brand, timeline, and visual goals..."></textarea>
+        </div>
+        <div class="inquiry-actions">
+          <button type="submit" class="btn btn--gold">Generate Brief &amp; Copy</button>
+          <a href="#" id="inq-whatsapp-link" class="btn btn--bracket" target="_blank" rel="noopener noreferrer">( Send via WhatsApp Placeholder )</a>
+        </div>
+        <p class="mono-label form-feedback" id="inquiry-feedback" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
